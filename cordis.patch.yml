@@ -1,0 +1,4 @@
+# Local DSH 0.1.7 bundle registration; no host behavior.
+- insert:
+    - id: dsk-miku-skin
+      name: dsk-miku-skin
