@@ -32,6 +32,10 @@
       "immediately": true
     }
   },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js",
+    "test": "node --test test.mjs"
+  },
   "license": "MIT",
   "peerDependencies": {}
 }
